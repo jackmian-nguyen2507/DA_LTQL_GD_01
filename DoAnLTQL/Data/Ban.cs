@@ -14,5 +14,5 @@ namespace QuanLyQuanCaPhe.Data
         public string TrangThai { get; set; } = null!;
 
         public virtual ObservableCollectionListSource<HoaDon> HoaDon { get; } = new();
-    }
+    } 
 }

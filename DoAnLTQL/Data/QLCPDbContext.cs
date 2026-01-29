@@ -32,7 +32,9 @@ namespace QuanLyQuanCaPhe.Data
             );
         }
 
-        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        // Mapping API
+
+        /*protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.Entity<Ban>(entity =>
             {
@@ -456,6 +458,7 @@ namespace QuanLyQuanCaPhe.Data
 
 
         }
+        */
 
     }
 }
